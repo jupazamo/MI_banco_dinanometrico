@@ -2,7 +2,17 @@
     "name": "Integradora",
     "description": "Flows para cosas de materia integradora",
     "version": "0.0.1",
-    "dependencies": {},
+    "dependencies": {
+        "@flowfuse/node-red-dashboard": "1.29.0",
+        "@flowfuse/node-red-dashboard-2-ui-led": "1.1.0",
+        "node-red-contrib-modbus": "5.44.1",
+        "node-red-contrib-s7": "3.1.0",
+        "node-red-contrib-telegrambot": "16.4.0",
+        "node-red-contrib-ui-led": "0.4.11",
+        "node-red-contrib-whatsapp-cmb": "1.0.3",
+        "node-red-dashboard": "3.6.6",
+        "node-red-node-email": "5.0.0"
+    },
     "node-red": {
         "settings": {
             "flowFile": "flows.json",
